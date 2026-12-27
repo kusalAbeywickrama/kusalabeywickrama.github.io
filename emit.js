@@ -38,12 +38,14 @@
     const t = document.createElement('canvas'); t.width = W; t.height = H;
     const x = t.getContext('2d', { willReadFrequently: true });
     x.font = `700 ${fs}px "Familjen Grotesk", system-ui, sans-serif`; x.textBaseline = 'alphabetic';
-    if ('letterSpacing' in x) x.letterSpacing = st.letterSpacing;
     box = null; const bases = [];
     const m = x.measureText('x'), mid = ((m.fontBoundingBoxAscent || fs * .8) - (m.fontBoundingBoxDescent || fs * .2)) / 2;
     for (const e of h1.children) {
       const r = e.getBoundingClientRect(), l = r.left - R.left, y = r.top - R.top;
-      const base = y + r.height / 2 + mid; bases.push(base); x.fillText(e.textContent, l, base);
+      const base = y + r.height / 2 + mid; bases.push(base); 
+      // Place each letter where the browser laid it out. Canvas letter spacing is missing in some versions of Safari.
+      const T = e.firstChild, q = document.createRange();
+      for (let i = 0; i < T.length; i++) { q.setStart(T, i); q.setEnd(T, i + 1); x.fillText(T.data[i], q.getBoundingClientRect().left - R.left, base); }
       box = box ? { l: Math.min(box.l, l), t: Math.min(box.t, y), r: Math.max(box.r, l + r.width), b: y + r.height } : { l, t: y, r: l + r.width, b: y + r.height };
     }
     const px = x.getImageData(0, 0, W, H).data, w = t.width;
