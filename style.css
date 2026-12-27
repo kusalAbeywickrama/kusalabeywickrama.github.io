@@ -140,12 +140,6 @@ dt{font-family:var(--head);color:var(--soft)}dd{margin:0}
 .home .spectrum{flex:1 1 0;height:auto;min-height:76px;margin-top:clamp(.4rem,1.6svh,1.2rem)}
 .home .kinds{padding-top:clamp(.4rem,1.3svh,.8rem);padding-bottom:clamp(.4rem,1.3svh,.8rem)}
 .home .how{padding-bottom:clamp(.6rem,2svh,1.6rem)}
-.home .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem clamp(2rem,5vw,5rem);align-items:start}
-.home .lead p{max-width:none;font-size:clamp(1.05rem,1.5vw,1.4rem);line-height:1.5;text-wrap:pretty}
-.home .kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.home .kinds a{text-align:center}
-.home .how{text-align:center}
-/* Wide screens: the name runs on one line from margin to margin */
-@media (min-width:761px){.home h1{display:flex;justify-content:space-between;font-size:min(calc((100vw - 2*var(--pad))/9.3),25svh)}}
-@media (max-width:760px){.home .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}.home .how{text-align:left}.home h1{font-size:13.6vw}.home .lead{grid-template-columns:minmax(0,1fr)}.home .lead p{font-size:1.02rem;line-height:1.4;text-wrap:wrap}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
+.home .lead p{max-width:none;font-size:clamp(1.1rem,1.65vw,1.6rem);line-height:1.45;text-wrap:pretty}
+@media (max-width:760px){.home h1{font-size:13.6vw}.home .lead p{font-size:1.02rem;line-height:1.4;text-wrap:wrap}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
 @media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
