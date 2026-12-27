@@ -140,5 +140,8 @@ dt{font-family:var(--head);color:var(--soft)}dd{margin:0}
 .home .spectrum{flex:1 1 0;height:auto;min-height:76px;margin-top:clamp(.4rem,1.6svh,1.2rem)}
 .home .kinds{padding-top:clamp(.4rem,1.3svh,.8rem);padding-bottom:clamp(.4rem,1.3svh,.8rem)}
 .home .how{padding-bottom:clamp(.6rem,2svh,1.6rem)}
-@media (max-width:760px){.home h1{font-size:13.6vw}.home .lead p{font-size:1.06rem;line-height:1.42}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
+.home .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem clamp(2rem,5vw,5rem);align-items:start}
+.home .lead p{max-width:none;font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.5;text-wrap:pretty}
+.home .lead .who{font-size:clamp(1.2rem,1.85vw,1.7rem);line-height:1.35;text-wrap:balance}
+@media (max-width:760px){.home h1{font-size:13.6vw}.home .lead{grid-template-columns:minmax(0,1fr)}.home .lead p,.home .lead .who{font-size:1.02rem;line-height:1.4;text-wrap:wrap}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
 @media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
