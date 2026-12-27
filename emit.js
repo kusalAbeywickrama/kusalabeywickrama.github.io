@@ -37,23 +37,34 @@
     const st = getComputedStyle(h1), fs = parseFloat(st.fontSize);
     const t = document.createElement('canvas'); t.width = W; t.height = H;
     const x = t.getContext('2d', { willReadFrequently: true });
-    x.font = `700 ${fs}px "Familjen Grotesk", system-ui, sans-serif`; x.textBaseline = 'middle';
+    x.font = `700 ${fs}px "Familjen Grotesk", system-ui, sans-serif`; x.textBaseline = 'alphabetic';
     if ('letterSpacing' in x) x.letterSpacing = st.letterSpacing;
-    box = null;
+    box = null; const bases = [];
+    const m = x.measureText('x'), mid = ((m.fontBoundingBoxAscent || fs * .8) - (m.fontBoundingBoxDescent || fs * .2)) / 2;
     for (const e of h1.children) {
       const r = e.getBoundingClientRect(), l = r.left - R.left, y = r.top - R.top;
-      x.fillText(e.textContent, l, y + r.height / 2);
+      const base = y + r.height / 2 + mid; bases.push(base); x.fillText(e.textContent, l, base);
       box = box ? { l: Math.min(box.l, l), t: Math.min(box.t, y), r: Math.max(box.r, l + r.width), b: y + r.height } : { l, t: y, r: l + r.width, b: y + r.height };
     }
     const px = x.getImageData(0, 0, W, H).data, w = t.width;
-    step = Math.max(2.7, fs / 29); dots = [];
+    step = Math.max(2.7, fs / 31); dots = [];
     const line = (k, u) => { const L = KIND[k].l; u *= L.reduce((t, a) => t + a[1], 0); for (const a of L) if ((u -= a[1]) < 0) return a[0]; return L[0][0]; };
     let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
     const kind = () => { const k = names[(rnd() * 4) | 0]; return { k, nm: line(k, rnd()) }; };
-    for (let y = box.t - fs * .1; y < box.b + fs * .3; y += step) for (let a = box.l - 4; a < box.r + 8; a += step) {
-      const X = a + (rnd() - .5) * step * .55, Y = y + (rnd() - .5) * step * .55;
-      if (X < 0 || Y < 0 || X >= W || Y >= H) continue;
-      if (px[((Y | 0) * w + (X | 0)) * 4 + 3] > 120) dots.push({ x: X, y: Y, ...kind(), i: 0, r: step * (.32 + rnd() * .12), n: 1 });
+    // Fit the dots to each stroke, row by row up from the baseline, so every letter has full, even edges
+    const inset = step * .42, on = (X, Y) => px[(Y * w + X) * 4 + 3] > 120;
+    for (const base of bases) for (let n = -Math.ceil(fs * .3 / step); n < fs * .85 / step; n++) {
+      const y = base - inset - n * step, Y = Math.round(y);
+      if (Y < 0 || Y >= t.height) continue;
+      for (let a = 0; a < w; a++) if (on(a, Y)) {
+        let b = a; while (b < w && on(b, Y)) b++;
+        const len = b - a - 2 * inset, c = Math.max(0, Math.round(len / step));
+        if (b - a > step * .5) for (let i = 0; i <= c; i++) {
+          const X = c ? a + inset + len * i / c : (a + b) / 2;
+          dots.push({ x: X + (rnd() - .5) * step * .22, y: y + (rnd() - .5) * step * .22, ...kind(), i: 0, r: step * (.33 + rnd() * .11), n: 1 });
+        }
+        a = b;
+      }
     }
     const end = spec ? spec.getBoundingClientRect().top - R.top : H;
     for (let i = 0; i < W * end / 6500; i++) dots.push({ x: rnd() * W, y: rnd() * end, ...kind(), i: 0, r: .9, n: 0 });
@@ -97,7 +108,8 @@
       sweep.t += dt / sweep.d;
       if (sweep.t >= 1) { sweep = null; laser = null; }
       else { const n = sweep.n, u = sweep.t * n, row = Math.floor(u), f = u - row, q = row % 2 ? 1 - f : f;
-        laser = { x: box.l + (box.r - box.l) * q, y: box.t + (box.b - box.t) * (row + .5) / n }; }
+        const o = R0(); // start and end past the letters, so the last one is lit as fully as the rest
+        laser = { x: box.l - o + (box.r - box.l + 2 * o) * q, y: box.t + (box.b - box.t) * (row + .5) / n }; }
     }
     const s2 = 2 * (R0() * .55) ** 2; let live = !!(laser || sweep || only || photons.length); const lit = [];
     for (const d of dots) {
