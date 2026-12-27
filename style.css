@@ -142,4 +142,13 @@ dt{font-family:var(--head);color:var(--soft)}dd{margin:0}
 .home .how{padding-bottom:clamp(.6rem,2svh,1.6rem)}
 .home .lead p{max-width:none;font-size:clamp(1.1rem,1.65vw,1.6rem);line-height:1.45;text-wrap:pretty}
 @media (max-width:760px){.home h1{font-size:13.6vw}.home .lead p{font-size:1.02rem;line-height:1.4;text-wrap:wrap}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
-@media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
+/* Profile icons: in the top bar on wide screens, in the top right of the dark header on phones */
+.social{display:flex;align-items:stretch}
+nav .social{margin-left:.6rem;padding-left:.6rem;border-left:1px solid var(--rule);margin-right:-.6rem}
+.social a{display:flex;align-items:center;justify-content:center;width:2.6rem}
+.social svg{width:1.3rem;height:1.3rem;fill:currentColor}
+nav .social a:hover{background:#e4e9f6;color:var(--link)}
+header>.social.small{display:none}
+@media (max-width:1040px){nav .name{display:none}nav .name+.tab{margin-left:-1.35rem}nav .social{margin-left:auto}}
+@media (max-width:760px){nav .social{display:none}nav .name+.tab{margin-left:0}header>.social.small{display:flex;position:absolute;z-index:2;top:0;right:calc(var(--pad) - .6rem)}.social.small a{color:#fff;height:2.75rem}}
+@media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time,.social,header>.social.small{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
