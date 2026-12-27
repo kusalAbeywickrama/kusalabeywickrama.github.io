@@ -147,5 +147,5 @@
   let ready = false;
   const go = () => { if (!ready) { ready = true; start(); } };
   document.fonts.load('700 80px "Familjen Grotesk"').then(go, go); setTimeout(go, 2500);
-  let tm; addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(() => { if (!ready || head.clientWidth === Math.round(W)) return; photons = []; build(); if (still) for (const d of dots) d.i = .8; draw(); }, 150); });
+  let tm; addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(() => { if (!ready || (head.clientWidth === Math.round(W) && Math.abs(head.clientHeight - H) < 2)) return; photons = []; build(); if (still) for (const d of dots) d.i = .8; draw(); }, 150); });
 })();

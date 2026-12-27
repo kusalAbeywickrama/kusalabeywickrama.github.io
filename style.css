@@ -132,4 +132,13 @@ dt{font-family:var(--head);color:var(--soft)}dd{margin:0}
 @media print{.spectra,.note,nav{display:none}}
 
 @media (max-width:760px){nav{padding:0}nav .name{display:none}nav .tab{flex:1 1 auto;justify-content:center;padding:1.05rem .25rem;font-size:min(1rem,4.3vw)}.kinds{font-size:1.02rem;gap:.5rem}.kinds a{padding:.5rem .7rem}.row{grid-template-columns:5rem minmax(0,1fr)}}
-@media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time{display:none}.lit h1{color:#000}header{background:none;color:#000}}
+/* Home: the whole first section fits in the window. The name scales with the window height and the spectrum takes what is left. */
+.home header{display:flex;flex-direction:column;height:calc(100svh - 3.55rem);min-height:max-content;max-height:64rem;padding-top:clamp(.4rem,2svh,1.4rem)}
+.home header>*{flex:none}
+.home h1{font-size:min(13.6vw,14.5rem,19.5svh);margin-top:clamp(0rem,1.5svh,2rem)}
+.home .lead{padding-top:clamp(.7rem,2.6svh,2.6rem)}
+.home .spectrum{flex:1 1 0;height:auto;min-height:76px;margin-top:clamp(.4rem,1.6svh,1.2rem)}
+.home .kinds{padding-top:clamp(.4rem,1.3svh,.8rem);padding-bottom:clamp(.4rem,1.3svh,.8rem)}
+.home .how{padding-bottom:clamp(.6rem,2svh,1.6rem)}
+@media (max-width:760px){.home h1{font-size:13.6vw}.home .lead p{font-size:1.06rem;line-height:1.42}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
+@media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
