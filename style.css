@@ -33,7 +33,6 @@ nav a:focus-visible{outline-offset:-3px}
 section[hidden]+section{border-top:0}
 
 
-/* Photo on the About page */
 
 /* Denser layout */
 main section{padding-top:clamp(2.2rem,4.5vw,3.4rem);padding-bottom:clamp(2.2rem,4.5vw,3.4rem)}
@@ -55,10 +54,7 @@ footer p{margin:0}
 footer a{color:#fff}
 footer .fname{font-weight:700;font-size:1.3rem}
 footer p:last-child{margin-left:auto;color:var(--top-soft)}
-.about-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 2.5rem;align-items:start;max-width:none}
-.about-row .me-photo{grid-column:2;grid-row:1/span 9;aspect-ratio:4/5;margin:0}
-.about-row p{grid-column:1}
-@media (max-width:900px){.about-row{display:block}.about-row .me-photo{max-width:26rem;margin-bottom:1.6rem}footer p:last-child{margin-left:0}}
+@media (max-width:900px){footer p:last-child{margin-left:0}}
 
 /* Figures */
 .strip{background:var(--top);margin:0 0 1rem;padding:.9rem 0 0;color:var(--top-soft);font:400 .95rem/1.5 var(--head)}
@@ -119,13 +115,14 @@ h1{padding:0 var(--pad);font-weight:700;letter-spacing:-.02em;font-size:clamp(2.
 .cv{margin:1.4rem 0 0;padding:0 var(--pad)}
 .cv a{display:inline-block;padding:.6rem 1.2rem;border-radius:99px;background:#fff;color:var(--top);font:600 1.05rem/1.2 var(--head);text-decoration:none}
 .cv a:hover{background:#dfe6f7}
-.me-photo{overflow:hidden;border-radius:.6rem}
-.me-photo img{display:block;width:100%;height:100%;object-fit:cover}
-.about-row:not(:has(.me-photo)){display:block}
+.home header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.me-photo{position:relative;overflow:hidden;width:clamp(12rem,21vw,18rem);aspect-ratio:4/5;margin:0 var(--pad) 0 0;border-radius:.8rem;background:#16244c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;color:var(--top-soft)}
+.me-photo svg{width:38%;fill:#3a4a78}
+.me-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .goal{margin:0 0 1.1rem;padding:.9rem 1.1rem;background:#eef2fb;border-radius:.6rem}
 .goal h4{margin:0 0 .2rem;font:600 1.05rem/1.3 var(--head)}
 .goal p{margin:0}
-@media (max-width:760px){header{padding-top:3.4rem}}
+@media (max-width:760px){header{padding-top:3.4rem}.home header{display:block}.me-photo{width:min(15rem,60vw);margin:1.8rem var(--pad) 0}}
 /* Profile icons: in the top bar on wide screens, in the top right of the dark header on phones */
 .social{display:flex;align-items:stretch}
 nav .social{margin-left:.6rem;padding-left:.6rem;border-left:1px solid var(--rule);margin-right:-.6rem}
