@@ -28,7 +28,7 @@
     r.addColorStop(0, '#fff'); r.addColorStop(.12, col(key)); r.addColorStop(.32, col(key, .36)); r.addColorStop(1, col(key, 0));
     x.fillStyle = r; x.fillRect(0, 0, 64, 64); return cache[key] = s;
   };
-  let W, H, dots = [], step, box, sp, photons = [], hist = Object.fromEntries(names.map(k => [k, new Float32Array(NB)]));
+  let rows = 1, W, H, dots = [], step, box, sp, photons = [], hist = Object.fromEntries(names.map(k => [k, new Float32Array(NB)]));
   let laser = null, sweep = null, only = null, run = 0, last = 0, budget = 0;
 
   function build() {
@@ -55,7 +55,8 @@
     const kind = () => { const k = names[(rnd() * 4) | 0]; return { k, nm: line(k, rnd()) }; };
     // Fit the dots to each stroke, row by row up from the baseline, so every letter has full, even edges
     const inset = step * .42, on = (X, Y) => px[(Y * w + X) * 4 + 3] > 120;
-    for (const base of bases) for (let n = -Math.ceil(fs * .3 / step); n < fs * .85 / step; n++) {
+    const lines = [...new Set(bases.map(Math.round))]; rows = lines.length;
+    for (const base of lines) for (let n = -Math.ceil(fs * .3 / step); n < fs * .85 / step; n++) {
       const y = base - inset - n * step, Y = Math.round(y);
       if (Y < 0 || Y >= t.height) continue;
       for (let a = 0; a < w; a++) if (on(a, Y)) {
@@ -63,6 +64,7 @@
         const len = b - a - 2 * inset, c = Math.max(0, Math.round(len / step));
         if (b - a > step * .5) for (let i = 0; i <= c; i++) {
           const X = c ? a + inset + len * i / c : (a + b) / 2;
+          if (dots.some(d => (d.x - X) ** 2 + (d.y - y) ** 2 < (step * .74) ** 2)) continue; // no overlapping dots
           dots.push({ x: X + (rnd() - .5) * step * .22, y: y + (rnd() - .5) * step * .22, ...kind(), i: 0, r: step * (.33 + rnd() * .11), n: 1 });
         }
         a = b;
@@ -130,7 +132,7 @@
     run = live ? requestAnimationFrame(frame) : 0;
   }
   const wake = () => { if (!run && !still) { last = performance.now(); run = requestAnimationFrame(frame); } };
-  const scan = () => { sweep = { t: 0, n: h1.children.length, d: 1.5 * h1.children.length }; wake(); };
+  const scan = () => { sweep = { t: 0, n: rows, d: rows > 1 ? 3 : 2.4 }; wake(); };
 
   function start() {
     build(); document.documentElement.classList.add('lit');
