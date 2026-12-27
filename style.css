@@ -12,11 +12,10 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 p{margin:0 0 1em}
 
-/* Header: the title is drawn by emit.js as light emitters */
+/* Header */
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
-header{position:relative;overflow:hidden;background:var(--top);color:var(--top-ink);padding-top:1.4rem;touch-action:pan-y}
+header{position:relative;background:var(--top);color:var(--top-ink)}
 header>*{position:relative}
-.sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 nav{position:sticky;top:0;z-index:5;display:flex;align-items:stretch;padding:0 var(--pad);background:#fff;border-bottom:1px solid var(--rule);font:600 1.15rem/1 var(--head)}
 nav a{color:var(--ink);text-decoration:none;display:flex;align-items:center}
 nav .name{margin-right:auto;font-weight:700}
@@ -24,35 +23,17 @@ nav .tab{padding:1.15rem 1.35rem}
 nav .tab:hover{background:#e4e9f6}
 nav .tab[aria-current]{background:var(--link);color:#fff}
 nav a:focus-visible{outline-offset:-3px}
-h1{padding:0 var(--pad);font-weight:700;letter-spacing:-.02em;line-height:.93;text-wrap:nowrap}
-h1 span{display:block;width:max-content}
-.home h1{font-size:min(13.6vw,14.5rem);margin-top:clamp(1rem,2.5vw,2rem)}
-.inner h1{font-size:min(14vw,10.5rem);margin:clamp(1rem,3vw,2.2rem) 0 .28em}
-.lit h1{color:transparent}
-.lit h1 ::selection{background:#93b4ff66}
-.lead{padding:clamp(1.6rem,3vw,2.6rem) var(--pad) 0}
-.lead p{margin:0;font-size:1.2rem;line-height:1.5;max-width:52rem}
-.how{margin:0;padding:0 var(--pad) 1.6rem;font-size:1rem;line-height:1.5;color:var(--top-soft)}
-.home .kinds{padding-bottom:.6rem}
-.spectrum{height:clamp(120px,17vw,190px);margin-top:1.2rem;border-bottom:1px solid var(--top-line)}
-.axis{position:relative;height:2rem;font:400 .95rem/2rem var(--head);color:var(--top-soft)}
-.axis span{position:absolute;transform:translateX(-50%)}
-.axis .unit{right:var(--pad);transform:none}
 .kinds{display:flex;flex-wrap:wrap;gap:.6rem .8rem;padding:.8rem var(--pad) 1.6rem;font:600 1.15rem/1.2 var(--head)}
 .kinds a{color:var(--c,#fff);background:#ffffff0f;border:1px solid #ffffff2e;border-radius:99px;padding:.55rem 1.15rem;font-weight:600;text-decoration:none;transition:background .15s,border-color .15s}
 .kinds a[data-kind=gaas]{--c:#a992ff!important}
 .kinds a[data-kind=tm]{--c:#46de80!important}
 .kinds a:hover{background:#ffffff21;border-color:var(--c,#fff)}
 .kinds a[aria-current]{background:var(--c,#fff);border-color:var(--c,#fff);color:var(--top)}
-.home .kinds{padding-bottom:.8rem}
-.how{margin:0;padding:0 var(--pad) 1.6rem;font-size:1rem;line-height:1.5;color:var(--top-soft)}
 [hidden]{display:none!important}
 section[hidden]+section{border-top:0}
 
 
 /* Photo on the About page */
-.me-photo{position:relative;display:grid;place-items:center;aspect-ratio:3/2;margin:0 0 1.6rem;color:var(--top-soft);font:500 1.1rem/1.4 var(--head);background:radial-gradient(circle at 25% 54%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 89% 48%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 60% 87%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 27% 26%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 54% 54%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 63% 19%,#3fe08a 0 2px,transparent 3px),radial-gradient(circle at 85% 52%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 66% 11%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 31% 8%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 47% 70%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 70% 88%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 71% 57%,#3fe08a 0 2px,transparent 3px),radial-gradient(circle at 86% 14%,#3fe08a 0 2px,transparent 3px),radial-gradient(circle at 50% 28%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 76% 82%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 51% 40%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 53% 42%,#3fe08a 0 2px,transparent 3px),radial-gradient(circle at 88% 66%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 84% 94%,#3fe08a 0 2px,transparent 3px),radial-gradient(circle at 69% 34%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 70% 24%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 30% 11%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 11% 77%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 87% 7%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 75% 84%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 60% 74%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 71% 35%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 51% 95%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 4% 15%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 92% 92%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 60% 19%,#9678ff 0 2px,transparent 3px),radial-gradient(circle at 95% 36%,#f0e23c 0 2px,transparent 3px),radial-gradient(circle at 93% 86%,#ff4b3e 0 2px,transparent 3px),radial-gradient(circle at 38% 83%,#ff4b3e 0 2px,transparent 3px),var(--top)}
-.me-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
 /* Denser layout */
 main section{padding-top:clamp(2.2rem,4.5vw,3.4rem);padding-bottom:clamp(2.2rem,4.5vw,3.4rem)}
@@ -87,12 +68,6 @@ footer p:last-child{margin-left:auto;color:var(--top-soft)}
 .stream{background:var(--top);color:#fff;margin:1.25rem 0;padding:1.1rem 1.1rem 1rem;font:500 1rem/1.4 var(--head)}
 .stream svg{display:block;width:100%;height:22px;margin:.2rem 0 .8rem}
 .stream figcaption{color:var(--top-soft);font-weight:400;font-size:.95rem}
-.time{position:relative;background:var(--top);color:#fff;padding:1.8rem var(--pad) 1.4rem;border-top:1px solid var(--top-line);font:500 1rem/1.3 var(--head)}
-.row{display:grid;grid-template-columns:6.5rem minmax(0,1fr);align-items:center;margin-bottom:.55rem}
-.lane{position:relative;height:1.5rem;background:linear-gradient(var(--top-line),var(--top-line)) 0 50%/100% 1px no-repeat}
-.lane i{position:absolute;top:0;bottom:0;background:var(--c)}
-.years{position:relative;height:1.5rem;color:var(--top-soft);font-weight:400}
-.years span{position:absolute;transform:translateX(-50%)}
 .dot{display:inline-block;width:.62em;height:.62em;border-radius:50%;background:var(--c);margin-right:.35em;border:1px solid var(--ink)}
 .key{margin:0;padding:1.4rem var(--pad) 0;font-family:var(--head);word-spacing:0}
 .key .dot:not(:first-child){margin-left:1.2rem}
@@ -132,17 +107,25 @@ dt{font-family:var(--head);color:var(--soft)}dd{margin:0}
 @media (max-width:560px){.job{grid-template-columns:minmax(0,1fr)}.when:empty{display:none}}
 @media print{.spectra,.note,nav{display:none}}
 
-@media (max-width:760px){nav{padding:0}nav .name{display:none}nav .tab{flex:1 1 auto;justify-content:center;padding:1.05rem .25rem;font-size:min(1rem,4.3vw)}.kinds{font-size:1.02rem;gap:.5rem}.kinds a{padding:.5rem .7rem}.row{grid-template-columns:5rem minmax(0,1fr)}}
-/* Home: the whole first section fits in the window. The name scales with the window height and the spectrum takes what is left. */
-.home header{display:flex;flex-direction:column;height:calc(100svh - 3.55rem);min-height:max-content;max-height:64rem;padding-top:clamp(.4rem,2svh,1.4rem)}
-.home header>*{flex:none}
-.home h1{font-size:min(13.6vw,14.5rem,19.5svh);margin-top:clamp(0rem,1.5svh,2rem)}
-.home .lead{padding-top:clamp(.7rem,2.6svh,2.6rem)}
-.home .spectrum{flex:1 1 0;height:auto;min-height:76px;margin-top:clamp(.4rem,1.6svh,1.2rem)}
-.home .kinds{padding-top:clamp(.4rem,1.3svh,.8rem);padding-bottom:clamp(.4rem,1.3svh,.8rem)}
-.home .how{padding-bottom:clamp(.6rem,2svh,1.6rem)}
-.home .lead p{max-width:none;font-size:clamp(1.1rem,1.65vw,1.6rem);line-height:1.45;text-wrap:pretty}
-@media (max-width:760px){.home h1{font-size:13.6vw}.home .lead p{font-size:1.02rem;line-height:1.4;text-wrap:wrap}.home .how{font-size:.9rem;line-height:1.4}.home .kinds{font-size:.95rem}.home .kinds a{padding:.4rem .6rem}}
+@media (max-width:760px){nav{padding:0}nav .name{display:none}nav .tab{flex:1 1 auto;justify-content:center;padding:1.05rem .25rem;font-size:min(1rem,4.3vw)}.kinds{font-size:1.02rem;gap:.5rem}.kinds a{padding:.5rem .7rem}}
+/* Titles and home introduction */
+header{padding:clamp(2.2rem,5vw,3.8rem) 0 clamp(1.8rem,4vw,3rem)}
+h1{padding:0 var(--pad);font-weight:700;letter-spacing:-.02em;font-size:clamp(2.3rem,4.6vw,3.6rem)}
+.home h1{font-size:clamp(2.4rem,6.2vw,5rem)}
+.tagline{margin:.7rem 0 0;padding:0 var(--pad);font:500 clamp(1.1rem,1.7vw,1.45rem)/1.4 var(--head);color:var(--top-soft)}
+.lead{padding:clamp(1.2rem,2.4vw,2rem) var(--pad) 0}
+.lead p{margin:0;max-width:58rem;font-size:clamp(1.08rem,1.5vw,1.35rem);line-height:1.55;text-wrap:pretty}
+.kinds{padding:1.6rem var(--pad) 0}
+.cv{margin:1.4rem 0 0;padding:0 var(--pad)}
+.cv a{display:inline-block;padding:.6rem 1.2rem;border-radius:99px;background:#fff;color:var(--top);font:600 1.05rem/1.2 var(--head);text-decoration:none}
+.cv a:hover{background:#dfe6f7}
+.me-photo{overflow:hidden;border-radius:.6rem}
+.me-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.about-row:not(:has(.me-photo)){display:block}
+.goal{margin:0 0 1.1rem;padding:.9rem 1.1rem;background:#eef2fb;border-radius:.6rem}
+.goal h4{margin:0 0 .2rem;font:600 1.05rem/1.3 var(--head)}
+.goal p{margin:0}
+@media (max-width:760px){header{padding-top:3.4rem}}
 /* Profile icons: in the top bar on wide screens, in the top right of the dark header on phones */
 .social{display:flex;align-items:stretch}
 nav .social{margin-left:.6rem;padding-left:.6rem;border-left:1px solid var(--rule);margin-right:-.6rem}
@@ -152,4 +135,4 @@ nav .social a:hover{background:#e4e9f6;color:var(--link)}
 header>.social.small{display:none}
 @media (max-width:1040px){nav .name{display:none}nav .name+.tab{margin-left:-1.35rem}nav .social{margin-left:auto}}
 @media (max-width:760px){nav .social{display:none}nav .name+.tab{margin-left:0}header>.social.small{display:flex;position:absolute;z-index:2;top:0;right:calc(var(--pad) - .6rem)}.social.small a{color:#fff;height:2.75rem}}
-@media print{footer{display:none}nav{position:static}.sky,.spectrum,.axis,.kinds,.how,.time,.social,header>.social.small{display:none}.lit h1{color:#000}header{background:none;color:#000}.home header{display:block;height:auto}}
+@media print{footer{display:none}nav{position:static}.kinds,.cv,.social,header>.social.small{display:none}header{background:none;color:#000}}
