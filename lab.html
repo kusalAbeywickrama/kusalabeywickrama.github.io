@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab, Kusal Abeywickrama</title>
 <meta name="description" content="Cryogenic and optical setups built by Kusal Abeywickrama, from empty optical tables to a working quantum optics lab.">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body class="inner lab">
 <nav aria-label="Main"><a class="name" href="index.html">Kusal Abeywickrama</a><a class="tab" href="index.html">Home</a><a class="tab" href="research.html">Research</a><a class="tab" href="lab.html" aria-current="page">Lab</a><a class="tab" href="resume.html">Résumé</a><a class="tab" href="publications.html">Publications</a><span class="social"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></span></nav>
@@ -30,9 +30,10 @@
 <main>
 <!-- Photos: upload resonant.jpg, monochromator.jpg or software.jpg next to this file. Each one appears by itself. -->
 <section>
-  <h2>Setups</h2>
+  <div class="side"><h2>Setups</h2>
+    <div class="tabs" role="tablist" aria-label="Setups" aria-orientation="vertical" hidden><button type="button" role="tab" id="tab-confocal" aria-controls="confocal">Confocal microscopes</button><button type="button" role="tab" id="tab-lasers" aria-controls="lasers">Lasers and AOMs</button><button type="button" role="tab" id="tab-resonant" aria-controls="resonant">Resonant excitation</button><button type="button" role="tab" id="tab-monochromator" aria-controls="monochromator">Monochromators</button><button type="button" role="tab" id="tab-software" aria-controls="software">Control software</button></div>
+  </div>
   <div class="col">
-    <div class="tabs" role="tablist" aria-label="Setups" hidden><button type="button" role="tab" id="tab-confocal" aria-controls="confocal">Confocal</button><button type="button" role="tab" id="tab-lasers" aria-controls="lasers">Lasers and AOMs</button><button type="button" role="tab" id="tab-resonant" aria-controls="resonant">Resonant excitation</button><button type="button" role="tab" id="tab-monochromator" aria-controls="monochromator">Monochromator</button><button type="button" role="tab" id="tab-software" aria-controls="software">Software</button></div>
     <div class="panels">
     <div class="setup" id="confocal">
       <div><h3>Cryogenic confocal microscopes</h3><p>A laser is focused onto a cold sample, and the light from the same small spot is collected. Used for photoluminescence and excitation spectroscopy, with excitation from 355 to 1500 nm and superconducting nanowire detectors.</p></div>
@@ -101,7 +102,7 @@
 })();
 </script>
 <script>
-// Setups as tabs. A link such as lab.html#resonant opens that tab. Without JavaScript all setups are listed.
+// Setups as a side menu. A link such as lab.html#resonant opens that tab. Without JavaScript all setups are listed.
 (() => {
   const list = document.querySelector('.tabs'), tabs = [...list.children], panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
   const show = (i, focus) => {
@@ -111,14 +112,14 @@
   tabs.forEach((t, i) => {
     t.onclick = () => show(i);
     t.onkeydown = e => {
-      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
       if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); }
     };
     panels[i].setAttribute('role', 'tabpanel'); panels[i].setAttribute('aria-labelledby', t.id);
   });
   const fromUrl = () => Math.max(0, panels.findIndex(p => '#' + p.id === location.hash));
   addEventListener('hashchange', () => show(fromUrl()));
-  list.hidden = false; list.parentNode.classList.add('tabbed'); show(fromUrl());
+  list.hidden = false; list.closest('section').classList.add('tabbed'); show(fromUrl());
 })();
 </script>
 </main>
