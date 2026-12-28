@@ -1,7 +1,7 @@
 @font-face{font-family:"Familjen Grotesk";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Literata";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/literata/files/literata-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{--top:#0a1533;--top-ink:#fff;--top-soft:#b6c3e4;--top-line:#3a4a78;--er:#ff4b3e;--tm:linear-gradient(90deg,#9088ff 34%,#46de80 34% 67%,#ff8a3a 67%);--inas:#f0e23c;--qd:#9678ff;--ink:#0f1938;--soft:#525d7c;--page:#fff;--rule:#d8deec;--link:#2546c4;--focus:#ff7350;--sky:#3fb4ff;--leaf:#3fe08a;
---head:"Familjen Grotesk",system-ui,sans-serif;--body:"Literata",Georgia,serif;--pad:clamp(1.25rem,5vw,4.5rem)}
+--head:"Familjen Grotesk",system-ui,sans-serif;--body:"Literata",Georgia,serif;--pad:max(clamp(1.25rem,5vw,4.5rem),calc((100vw - 78rem)/2))}
 *{box-sizing:border-box}
 html{color-scheme:light;scroll-padding-top:5rem}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -190,6 +190,9 @@ sup,sub{font-size:.7em;line-height:0}
 .figs+.about{margin-top:1.8rem}
 .did strong{font-family:var(--head);font-weight:600}
 /* Lab: diagram of the main setup, full width. On a phone it scrolls sideways so the labels stay readable. */
-.plan{display:block}.plan figure{margin:1.4rem 0 0;max-width:68rem}.plan img{display:block;width:100%;height:auto}
+.plan{display:block}.plan figure{margin:1.4rem 0 0}.plan img{display:block;width:100%;height:auto}
 .plan figcaption{margin-top:1rem;max-width:54rem;color:var(--soft);line-height:1.5}
 @media (max-width:760px){.plan-view{overflow-x:auto;margin-right:calc(var(--pad)*-1)}.plan img{width:46rem;max-width:none}}
+/* Wide windows: the page is centered (see --pad), and a research topic shows its text beside its figures. */
+@media (min-width:1100px){.ask:not([hidden]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto 1fr;gap:0 3rem}
+.ask>*{grid-column:1/-1}.ask>.about{grid-column:1}.ask>.figs{grid-column:2;grid-row:2/span 2;margin-top:1.6rem}.ask h2{max-width:none}.asks{max-width:none}}
