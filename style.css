@@ -176,3 +176,4 @@ header>.social.small{display:none}
 .asks dt{color:var(--ink);font-weight:600;font-size:1.15rem}
 .asks dd{margin:0}
 @media (max-width:760px){.asks div{grid-template-columns:minmax(0,1fr)}}
+sup,sub{font-size:.7em;line-height:0}
