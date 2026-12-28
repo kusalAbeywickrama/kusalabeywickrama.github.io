@@ -188,3 +188,4 @@ sup,sub{font-size:.7em;line-height:0}
 .figs .show-nav button{color:var(--ink);background:none;border-color:var(--rule)}
 .figs .show-nav button:hover{background:#e4e9f6}
 .figs+.about{margin-top:1.8rem}
+.did strong{font-family:var(--head);font-weight:600}
