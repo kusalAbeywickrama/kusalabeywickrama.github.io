@@ -17,15 +17,14 @@
 <main>
 <section class="ask" data-topic="gaas">
   <h2>How narrow and how uniform is the emission of droplet-etched GaAs quantum dots?</h2>
-  <p class="about">GaAs quantum dots grown by local droplet etching have very little strain. In photoluminescence (PL) at 4 K they emit near 794 nm, blue-shifted from the bulk GaAs band gap by quantum confinement. The peak wavelengths of 50 dots are distributed with a FWHM of only 3.1 nm. At higher laser power, a second line appears about 1.5 nm to the red, consistent with the biexciton. These studies are still underway.</p>
+  <p class="about">GaAs quantum dots grown by local droplet etching have very little strain. We study single dots with photoluminescence (PL) spectroscopy at 4 K. These studies are still underway.</p>
   <div class="figs">
     <div class="slides" tabindex="0" role="group" aria-label="Figures">
-      <figure><img src="gaas-map.jpg" alt="Color map of normalized emission against wavelength for more than 50 quantum dots, mostly between 791 and 797 nm" width="1300" height="933"><figcaption><p>PL spectra of individual dots at 4 K. Each row is one dot, normalized to its maximum.</p></figcaption></figure>
       <figure><img src="gaas-layers.jpg" alt="Layer structure of the GaAs quantum dot sample" width="480" height="872"><figcaption><p>Layer structure of the GaAs quantum dot sample.</p></figcaption></figure>
     </div>
     <div class="show-nav" hidden><button type="button" class="play" aria-label="Pause the figures"></button><button type="button" aria-label="Previous figure">←</button><span></span><button type="button" aria-label="Next figure">→</button></div>
   </div>
-  <p class="about">In a separate project with a different sample, a single GaAs quantum dot sits inside a dielectric, Mie-resonant metasurface. The metasurface enhances the PL by about ten times. The neutral exciton emits anti-bunched light, g²(0) &lt; 0.5, and the positively charged exciton emits super-bunched light, g²(0) &gt; 3.5. I contributed PL measurements to this collaboration (<a href="https://arxiv.org/abs/2603.03186">preprint</a>).</p>
+  <p class="about">I also contributed PL measurements to a collaboration on a GaAs quantum dot in a dielectric metasurface, which is a different sample (<a href="https://arxiv.org/abs/2603.03186">preprint</a>).</p>
   <h3>Questions we are pursuing</h3>
   <dl class="asks">
     <div><dt>Exciton complexes</dt><dd>Which lines come from the neutral exciton, the trions and the biexciton?</dd></div>
@@ -54,10 +53,9 @@
 </section>
 <section class="ask" data-topic="inas">
   <h2>Can a gated InAs quantum dot be a single-photon source in the telecom O-band?</h2>
-  <p class="about">InAs quantum dots grown by local droplet etching emit between about 1250 and 1370 nm at 4 K, with well-separated s-shell and p-shell lines. In gated samples, a doped GaAs layer acts as an electron reservoir. The gate voltage charges a dot one electron at a time, from the neutral exciton X to the trion X⁻, and shifts the lines through the Stark effect. A line at 1353 nm has a lifetime of 1.66 ns and g²(0) = 0.27 under pulsed excitation. These studies are still underway.</p>
+  <p class="about">InAs quantum dots grown by local droplet etching can emit in the telecom O-band. In gated samples, a doped GaAs layer acts as an electron reservoir. The gate voltage charges a dot one electron at a time, from the neutral exciton X to the trion X⁻, and shifts the lines through the Stark effect. We study them with polarization-resolved PL, lifetime and photon correlation measurements at 4 K. These studies are still underway.</p>
   <div class="figs">
     <div class="slides" tabindex="0" role="group" aria-label="Figures">
-      <figure><img src="inas-map.jpg" alt="Color map of emission against wavelength and gate voltage, with sharp lines that shift with voltage" width="1500" height="982"><figcaption><p>PL of a gated dot between −1.25 and −0.25 V. The lines shift with the gate voltage through the Stark effect.</p></figcaption></figure>
       <figure><img src="inas-layers.jpg" alt="Layer structure of the gated InAs quantum dot sample with a voltage source" width="640" height="983"><figcaption><p>Layer structure of the gated InAs quantum dot sample.</p></figcaption></figure>
       <figure><img class="small" src="inas-chip.jpg" alt="Sample on a small purple circuit board with pins" width="154" height="133"><figcaption><p>Sample mounted on a circuit board.</p></figcaption></figure>
     </div>
@@ -94,6 +92,7 @@
 <script>
 // Figure shows: each one moves by itself every 7 seconds. A click on the figure, the arrows, a swipe or the arrow keys also move it.
 document.querySelectorAll('.figs').forEach(figs => {
+  if (figs.querySelectorAll('figure').length < 2) return; // a single figure needs no controls
   const every = 7000;
   const box = figs.querySelector('.slides'), nav = figs.querySelector('.show-nav');
   const n = box.children.length, [play, prev, next] = nav.querySelectorAll('button'), count = nav.querySelector('span');
