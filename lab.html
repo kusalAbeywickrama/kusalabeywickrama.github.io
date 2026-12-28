@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab, Kusal Abeywickrama</title>
+<meta name="description" content="Cryogenic and optical setups built by Kusal Abeywickrama, from empty optical tables to a working quantum optics lab.">
+<link rel="stylesheet" href="style.css?v=15">
+</head>
+<body class="inner lab">
+<nav aria-label="Main"><a class="name" href="index.html">Kusal Abeywickrama</a><a class="tab" href="index.html">Home</a><a class="tab" href="research.html">Research</a><a class="tab" href="lab.html" aria-current="page">Lab</a><a class="tab" href="resume.html">Résumé</a><a class="tab" href="publications.html">Publications</a><span class="social"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></span></nav>
+<header>
+<div class="social small"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></div>
+<div class="intro">
+<h1><span>Lab</span></h1>
+<div class="lead"><p>Our lab started in 2023 as two bays of empty optical tables. I set it up under the supervision of <a href="https://sites.google.com/view/photonic-quantum-tech/team">Dr. Alisa Javadi</a>, from the shelves and plumbing to the optics. In summer 2026 it moved to a four-bay space, and every instrument was installed again.</p></div>
+</div>
+    <div class="show" role="group" aria-label="Lab photos">
+      <div class="slides" tabindex="0">
+        <figure><img src="lab.jpg" alt="The lab, with two optical tables and two cryostats" width="1600" height="900"><figcaption>Optical tables and cryostats</figcaption></figure>
+        <figure><img src="lab-2.jpg" alt="The lab seen from the aisle between the tables" width="1600" height="900"><figcaption>The lab from the other side</figcaption></figure>
+        <figure><img src="tables.jpg" alt="Two empty optical tables" width="1600" height="900"><figcaption>Empty optical tables</figcaption></figure>
+        <figure><img src="lasers.jpg" alt="Instrument rack next to an optical table with lasers and optics" width="1600" height="900"><figcaption>Laser table and its electronics</figcaption></figure>
+        <figure><img src="optics.jpg" alt="Close view of mirrors, lenses and optical fibers" width="1600" height="900"><figcaption>Lasers and fiber-coupled optics</figcaption></figure>
+        <figure><img src="room.jpg" alt="Shelves built over an optical table, next to a cryostat" width="1600" height="900"><figcaption>Shelves over the optical table</figcaption></figure>
+      </div>
+      <div class="show-nav" hidden><button type="button" class="play" aria-label="Pause the photo show"></button><button type="button" aria-label="Previous photo">←</button><span></span><button type="button" aria-label="Next photo">→</button></div>
+    </div>
+</header>
+<main>
+<!-- Photos: upload resonant.jpg, monochromator.jpg or software.jpg next to this file. Each one appears by itself. -->
+<section>
+  <h2>Setups</h2>
+  <div class="col">
+    <div class="tabs" role="tablist" aria-label="Setups" hidden><button type="button" role="tab" id="tab-confocal" aria-controls="confocal">Confocal</button><button type="button" role="tab" id="tab-lasers" aria-controls="lasers">Lasers and AOMs</button><button type="button" role="tab" id="tab-resonant" aria-controls="resonant">Resonant excitation</button><button type="button" role="tab" id="tab-monochromator" aria-controls="monochromator">Monochromator</button><button type="button" role="tab" id="tab-software" aria-controls="software">Software</button></div>
+    <div class="panels">
+    <div class="setup" id="confocal">
+      <div><h3>Cryogenic confocal microscopes</h3><p>A laser is focused onto a cold sample, and the light from the same small spot is collected. Used for photoluminescence and excitation spectroscopy, with excitation from 355 to 1500 nm and superconducting nanowire detectors.</p></div>
+      <figure class="shot"><img src="confocal.jpg" alt="Confocal microscope mounted on top of a cryostat"></figure>
+    </div>
+    <div class="setup" id="lasers">
+      <div><h3>Lasers and acousto-optic modulators</h3><p>Several lasers, including tunable ones, cover excitation from 355 to 1500 nm. Each beam is shaped and aligned in free space, then coupled into optical fiber that carries it to the experiments. Acousto-optic modulators (AOMs) use sound waves in a crystal to switch the light on and off quickly and to set its power.</p></div>
+      <figure class="shot"><img src="aom.jpg" alt="Laser, mirrors, modulators and fiber couplers on an optical table, seen from above"></figure>
+    </div>
+    <div class="setup" id="resonant">
+      <div><h3>Resonant excitation</h3><p>These setups drive an emitter at the same wavelength it emits. The challenge is to keep the laser light out of the detector.</p></div>
+      <figure class="shot" hidden><img src="resonant.jpg" alt="resonant excitation setup" onload="this.parentNode.hidden=false"></figure>
+    </div>
+    <div class="setup" id="monochromator">
+      <div><h3>Grating monochromator</h3><p>A diffraction grating spreads the light by wavelength, so that one narrow band can be picked out.</p></div>
+      <figure class="shot" hidden><img src="monochromator.jpg" alt="grating monochromator" onload="this.parentNode.hidden=false"></figure>
+    </div>
+    <div class="setup" id="software">
+      <div><h3>Control software</h3><p>Python controls the instruments, synchronizes the scans and fits the spectra automatically.</p></div>
+      <figure class="shot" hidden><img src="software.jpg" alt="control software on screen" onload="this.parentNode.hidden=false"></figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Equipment</h2>
+  <div class="col">
+    <div class="job"><p class="when">Cryostats</p><div><p>FourNineDesign SK-300 tabletop system, attoDRY, liquid nitrogen cryostat</p></div></div>
+    <div class="job"><p class="when">Detection</p><div><p>Superconducting nanowire detectors, spectrometers covering 300 to 1700 nm, photon counting and correlation</p></div></div>
+    <div class="job"><p class="when">Light</p><div><p>Tunable lasers, acousto-optic modulation</p></div></div>
+    <div class="job"><p class="when">Control</p><div><p>Python, NI-DAQ</p></div></div>
+  </div>
+</section>
+<section>
+  <h2>Training</h2>
+  <div class="col"><p>Six graduate students and about six undergraduates have learned to work in the lab with me.</p><p class="more"><a href="research.html">See what we measure with these setups</a></p></div>
+</section>
+<script>
+// Lab photo show: moves by itself every 5 seconds. A click on the photo, the arrows, a swipe or the arrow keys also move it.
+(() => {
+  const every = 5000;
+  const box = document.querySelector('.slides'), nav = document.querySelector('.show-nav');
+  const n = box.children.length, [play, prev, next] = nav.querySelectorAll('button'), count = nav.querySelector('span');
+  let at = 0, seen = false, timer, settle;
+  let on = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const wait = () => { clearTimeout(timer); if (on && seen && !document.hidden) timer = setTimeout(() => go(at + 1), every); };
+  const label = () => {
+    count.textContent = (at + 1) + ' of ' + n;
+    play.classList.toggle('paused', !on);
+    play.setAttribute('aria-label', on ? 'Pause the photo show' : 'Play the photo show');
+  };
+  const go = i => { at = (i + n) % n; box.scrollTo({ left: at * box.clientWidth }); label(); wait(); };
+  play.onclick = () => { on = !on; label(); wait(); };
+  prev.onclick = () => go(at - 1);
+  next.onclick = () => go(at + 1);
+  box.addEventListener('click', () => go(at + 1));
+  box.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(at + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(at - 1); }
+  });
+  box.addEventListener('scroll', () => { clearTimeout(settle); settle = setTimeout(() => { at = Math.round(box.scrollLeft / box.clientWidth); label(); wait(); }, 120); });
+  addEventListener('resize', () => box.scrollTo({ left: at * box.clientWidth, behavior: 'instant' }));
+  document.addEventListener('visibilitychange', wait);
+  new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; wait(); }, { threshold: .4 }).observe(box);
+  nav.hidden = false; label();
+})();
+</script>
+<script>
+// Setups as tabs. A link such as lab.html#resonant opens that tab. Without JavaScript all setups are listed.
+(() => {
+  const list = document.querySelector('.tabs'), tabs = [...list.children], panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+  const show = (i, focus) => {
+    tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; panels[k].classList.toggle('off', k !== i); });
+    if (focus) tabs[i].focus();
+  };
+  tabs.forEach((t, i) => {
+    t.onclick = () => show(i);
+    t.onkeydown = e => {
+      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); }
+    };
+    panels[i].setAttribute('role', 'tabpanel'); panels[i].setAttribute('aria-labelledby', t.id);
+  });
+  const fromUrl = () => Math.max(0, panels.findIndex(p => '#' + p.id === location.hash));
+  addEventListener('hashchange', () => show(fromUrl()));
+  list.hidden = false; list.parentNode.classList.add('tabbed'); show(fromUrl());
+})();
+</script>
+</main>
+<script>fetch("cv.pdf",{method:"HEAD"}).then(r=>{if(r.ok)document.querySelector(".cv").hidden=false}).catch(()=>{})</script>
+<footer><p class="fname">Kusal Abeywickrama</p><p><a href="mailto:kusalabeywickrama@ou.edu">kusalabeywickrama@ou.edu</a></p><p><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ">Google Scholar</a></p><p><a href="https://orcid.org/0009-0007-9020-745X">ORCID</a></p><p><a href="https://www.linkedin.com/in/kusalabeywickarama">LinkedIn</a></p><p>Department of Physics and Astronomy, University of Oklahoma</p></footer>
+</body>
+</html>
