@@ -191,7 +191,7 @@ sup,sub{font-size:.7em;line-height:0}
 .figs+.about{margin-top:1.8rem}
 .did strong{font-family:var(--head);font-weight:600}
 /* Lab: diagram of the main setup, full width. On a phone it scrolls sideways so the labels stay readable. */
-.plan{display:block}.plan .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(24rem,100%),1fr));gap:.7rem 4rem;margin:.9rem 0 0}.plan .about p{margin:0}.plan figure{margin:1.4rem 0 0}.plan img{display:block;width:100%;height:auto}
+.plan{display:block}.plan .about{margin:.9rem 0 0;font-size:1.15rem;line-height:1.6;text-wrap:pretty}.plan figure{margin:1.4rem 0 0}.plan img{display:block;width:100%;height:auto}
 .plan figcaption{margin-top:1rem;text-align:center;text-wrap:balance;color:var(--soft);line-height:1.5}
 @media (max-width:760px){.plan-view{overflow-x:auto;margin-right:calc(var(--pad)*-1)}.plan img{width:46rem;max-width:none}}
 /* Wide windows: the page is centered (see --pad), and a research topic shows its text beside its figures. */
