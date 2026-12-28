@@ -221,3 +221,9 @@ sup,sub{font-size:.7em;line-height:0}
 @media (max-width:1100px){.projects.on{grid-template-columns:12rem minmax(0,1fr);gap:1rem 2.5rem}.projects.on .proj{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){.projects.on{grid-template-columns:minmax(0,1fr)}}
 @media print{.projects.on,.projects.on .proj.off{display:grid}.projects.on .proj{margin-bottom:2rem}}
+/* Resonant excitation: two methods with their diagrams */
+.setup.whole{grid-template-columns:minmax(0,1fr)!important;gap:2rem}
+.way{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 2.5rem;align-items:center;border-top:1px solid var(--rule);padding-top:1.6rem}
+.way h4{margin:0;grid-column:1/-1;font:600 1.2rem/1.3 var(--head);color:var(--ink)}
+.way figure{margin:0}.way img{display:block;width:100%;height:auto}.way.wide{grid-template-columns:minmax(0,1fr)}
+@media (max-width:760px){.way{grid-template-columns:minmax(0,1fr)}.way:not(.wide) .plan-view{margin-right:0}.way.wide img{width:46rem;max-width:none}}

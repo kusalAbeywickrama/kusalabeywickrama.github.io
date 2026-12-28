@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab, Kusal Abeywickrama</title>
 <meta name="description" content="Cryogenic and optical setups built by Kusal Abeywickrama, from empty optical tables to a working quantum optics lab.">
-<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="style.css?v=34">
 </head>
 <body class="inner lab">
 <nav aria-label="Main"><a class="name" href="index.html">Kusal Abeywickrama</a><a class="tab" href="index.html">Home</a><a class="tab" href="research.html">Research</a><a class="tab" href="lab.html" aria-current="page">Lab</a><a class="tab" href="resume.html">Résumé</a><a class="tab" href="publications.html">Publications</a><span class="social"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></span></nav>
@@ -38,7 +38,7 @@
     <figcaption>Laser light (blue) excites the sample at 4 K. The emission (red) goes to a spectrometer for spectra, or to the SNSPDs and time tagger for lifetimes and photon correlations. <a href="setup.svg">Open the full-size diagram</a></figcaption>
   </figure>
 </section>
-<!-- Photos: upload resonant.jpg, monochromator.jpg or software.jpg next to this file. Each one appears by itself. -->
+<!-- Photos: upload monochromator.jpg or software.jpg next to this file. Each one appears by itself. -->
 <section>
   <div class="side"><h2>Setups</h2>
     <div class="tabs" role="tablist" aria-label="Setups" aria-orientation="vertical" hidden><button type="button" role="tab" id="tab-confocal" aria-controls="confocal">Confocal microscopes</button><button type="button" role="tab" id="tab-lasers" aria-controls="lasers">Lasers and AOMs</button><button type="button" role="tab" id="tab-resonant" aria-controls="resonant">Resonant excitation</button><button type="button" role="tab" id="tab-monochromator" aria-controls="monochromator">Monochromators</button><button type="button" role="tab" id="tab-software" aria-controls="software">Control software</button></div>
@@ -53,9 +53,12 @@
       <div><h3>Lasers and acousto-optic modulators</h3><p>I work with continuous-wave and pulsed lasers from the UV to the infrared (355 to 1500 nm), including tunable ones. Coupling a laser into optical fiber is a quick, routine task for me, and the fiber carries the light to the experiments. I also set up acousto-optic modulators (AOMs) and optical choppers, which switch the light on and off for time-resolved measurements. Laser locking is done with an NI-DAQ.</p></div>
       <figure class="shot"><img src="aom.jpg" alt="Laser, mirrors, modulators and fiber couplers on an optical table, seen from above"></figure>
     </div>
-    <div class="setup" id="resonant">
-      <div><h3>Resonant excitation</h3><p>These setups drive an emitter at the same wavelength it emits. The challenge is to keep the laser light out of the detector.</p></div>
-      <figure class="shot" hidden><img src="resonant.jpg" alt="resonant excitation setup" onload="this.parentNode.hidden=false"></figure>
+    <div class="setup whole" id="resonant">
+      <div><h3>Resonant excitation</h3><p>These setups drive an emitter at the same wavelength it emits. The challenge is to keep the laser light out of the detector. I use two methods in my work.</p></div>
+      <div class="way"><h4>Cross-polarization for quantum dots</h4><p>I use this method to excite single quantum dots resonantly. A linear polarizer and a polarizing beam splitter (PBS) separate the laser from the emission by polarization, and a quarter-wave plate fine-tunes the suppression. In tests of the setup, I suppressed the laser by seven orders of magnitude (OD&nbsp;7).</p>
+        <figure><div class="plan-view" tabindex="0" role="group" aria-label="Diagram of the cross-polarization setup"><img src="resonant-crosspol.svg" width="402" height="460" alt="Diagram: the laser leaves a fiber, passes a linear polarizer and is reflected by a polarizing beam splitter through a quarter-wave plate to the sample at 4 K. The emission passes the beam splitter to the detector."></div></figure></div>
+      <div class="way wide"><h4>Optical chopper for erbium ions</h4><p>I use this method to analyze erbium-doped samples. Erbium ions emit for milliseconds after the laser is switched off, so the laser and the emission can be separated in time. One chopper blade controls both beams. It blocks the detector while the laser is on, and opens it when the laser is off.</p>
+        <figure><div class="plan-view" tabindex="0" role="group" aria-label="Diagram of the chopper setup"><img src="resonant-chopper.svg" width="948" height="398" alt="Diagram: the laser and the emission pass the same chopper blade. A slit lets the laser through while a tab blocks the detector. After the blade turns, the laser is blocked and the emission passes."></div></figure></div>
     </div>
     <div class="setup" id="monochromator">
       <div><h3>Home-built grating monochromators</h3><p>I built two grating setups, one for visible and one for infrared light. They isolate a single emission peak from the rest of the spectrum, so that it can be analyzed separately in lifetime and photon correlation measurements.</p></div>
