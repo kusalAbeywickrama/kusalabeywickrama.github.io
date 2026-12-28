@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 14 960 610" role="img" aria-labelledby="st sd"><title id="st">Optical setup</title><desc id="sd">Continuous-wave and pulsed lasers travel through fibers to a confocal microscope and excite a sample in a cryostat. The emitted light returns through the microscope to a camera, a spectrometer and superconducting nanowire detectors read by a time tagger. A computer controls the instruments.</desc>
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fb8c9"/><stop offset="1" stop-color="#f3f8fb"/></linearGradient>
+<linearGradient id="metal"><stop offset="0" stop-color="#8ea3b3"/><stop offset=".5" stop-color="#f6fafc"/><stop offset="1" stop-color="#8ea3b3"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#444"/><stop offset=".45" stop-color="#eee"/><stop offset="1" stop-color="#333"/></linearGradient>
+<linearGradient id="las" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dede"/><stop offset=".5" stop-color="#b30f0f"/><stop offset="1" stop-color="#f3dede"/></linearGradient>
+<linearGradient id="wp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef9a3c"/><stop offset=".5" stop-color="#fff3e0"/><stop offset="1" stop-color="#ef9a3c"/></linearGradient>
+<linearGradient id="pd"><stop offset="0" stop-color="#ffc24a"/><stop offset="1" stop-color="#d23a10"/></linearGradient>
+</defs><style>.t{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#111}.b{font-weight:700}.ex,.em,.cab,.sig,.fib{fill:none}.ex{stroke:#1d4fd7;stroke-width:2.2}.em{stroke:#e01b1b;stroke-width:2.2}
+.cab{stroke:#444;stroke-width:2.2}.sig{stroke:#444;stroke-width:2.2;stroke-dasharray:8 5}.fib{stroke:#23237a;stroke-width:1.8;stroke-linejoin:round}</style>
+<g id="areas">
+<rect x="44" y="24" width="344" height="376" fill="#e6e6e6" stroke="none" stroke-width="0" />
+<text class="t b" x="56" y="44" text-anchor="start">Excitation</text>
+<rect x="412" y="112" width="288" height="222" fill="#e6e6e6" stroke="none" stroke-width="0" />
+<text class="t b" x="424" y="132" text-anchor="start">Confocal microscope</text>
+<rect x="456" y="352" width="244" height="184" fill="#e6e6e6" stroke="none" stroke-width="0" />
+<text class="t b" x="468" y="372" text-anchor="start">Cryostat, 4 K</text>
+<rect x="748" y="24" width="214" height="428" fill="#e6e6e6" stroke="none" stroke-width="0" />
+<text class="t b" x="760" y="44" text-anchor="start">Detection</text>
+</g>
+<g id="cables">
+<polyline class="cab" points="56,150 24,150 24,578 694,578"/>
+<polyline class="cab" points="56,330 24,330"/>
+<polyline class="cab" points="682,185 724,185 724,544"/>
+<polyline class="cab" points="764,152 724,152 724,185"/>
+<polyline class="cab" points="620,485 724,485"/>
+<polyline class="cab" points="794,302 724,302"/>
+<polyline class="cab" points="782,398 724,398"/>
+<circle cx="24" cy="330" r="3.6" fill="#444"/><circle cx="724" cy="185" r="3.6" fill="#444"/><circle cx="724" cy="485" r="3.6" fill="#444"/><circle cx="724" cy="302" r="3.6" fill="#444"/><circle cx="724" cy="398" r="3.6" fill="#444"/>
+<polyline class="sig" points="835,340 835,374"/>
+<polyline class="sig" points="888,398 934,398 934,614 92,614 92,350"/>
+<polyline class="cab" points="170,470 222,470"/>
+<text class="t" x="236" y="475" text-anchor="start">Computer control</text>
+<polyline class="sig" points="170,500 222,500"/>
+<text class="t" x="236" y="505" text-anchor="start">Timing signals</text>
+</g>
+<g id="excitation-light">
+<polyline class="ex" points="128,150 215,150 215,85 345,85 345,112"/>
+<polyline class="ex" points="128,330 345,330 345,255 362,255"/>
+<polyline class="ex" points="206,330 206,362"/>
+<polyline class="ex" points="480,196 480,300"/>
+<polyline class="ex" points="440,255 598,255 598,440"/>
+</g>
+<g id="emitted-light">
+<polyline class="em" points="602,440 602,152"/>
+<polyline class="em" points="600,185 656,185"/>
+<g transform="translate(0 0)">
+<polyline class="em" points="783,80 930,80 930,220 806,220 806,262"/>
+<polyline class="em" points="820,80 820,130"/>
+<polyline class="em" points="864,220 864,262"/>
+</g>
+</g>
+<g id="fibers">
+<path class="fib" d="M345 126C345 176 480 120 480 178"/>
+<path d="M376.0 255.0L377.3 254.8L378.5 254.2L379.7 253.1L380.8 251.8L381.7 250.1L382.5 248.2L383.1 246.1L383.5 244.0L383.7 241.9L383.7 239.8L383.6 237.9L383.3 236.2L382.8 234.9L382.3 233.8L381.7 233.2L381.0 233.0L380.3 233.2L379.7 233.8L379.2 234.9L378.7 236.2L378.4 237.9L378.3 239.8L378.3 241.9L378.5 244.0L378.9 246.1L379.5 248.2L380.3 250.1L381.2 251.8L382.3 253.1L383.5 254.2L384.7 254.8L386.0 255.0L387.3 254.8L388.5 254.2L389.7 253.1L390.8 251.8L391.7 250.1L392.5 248.2L393.1 246.1L393.5 244.0L393.7 241.9L393.7 239.8L393.6 237.9L393.3 236.2L392.8 234.9L392.3 233.8L391.7 233.2L391.0 233.0L390.3 233.2L389.7 233.8L389.2 234.9L388.7 236.2L388.4 237.9L388.3 239.8L388.3 241.9L388.5 244.0L388.9 246.1L389.5 248.2L390.3 250.1L391.2 251.8L392.3 253.1L393.5 254.2L394.7 254.8L396.0 255.0L397.3 254.8L398.5 254.2L399.7 253.1L400.8 251.8L401.7 250.1L402.5 248.2L403.1 246.1L403.5 244.0L403.7 241.9L403.7 239.8L403.6 237.9L403.3 236.2L402.8 234.9L402.3 233.8L401.7 233.2L401.0 233.0L400.3 233.2L399.7 233.8L399.2 234.9L398.7 236.2L398.4 237.9L398.3 239.8L398.3 241.9L398.5 244.0L398.9 246.1L399.5 248.2L400.3 250.1L401.2 251.8L402.3 253.1L403.5 254.2L404.7 254.8L406.0 255.0L407.3 254.8L408.5 254.2L409.7 253.1L410.8 251.8L411.7 250.1L412.5 248.2L413.1 246.1L413.5 244.0L413.7 241.9L413.7 239.8L413.6 237.9L413.3 236.2L412.8 234.9L412.3 233.8L411.7 233.2L411.0 233.0L410.3 233.2L409.7 233.8L409.2 234.9L408.7 236.2L408.4 237.9L408.3 239.8L408.3 241.9L408.5 244.0L408.9 246.1L409.5 248.2L410.3 250.1L411.2 251.8L412.3 253.1L413.5 254.2L414.7 254.8L416.0 255.0L417.3 254.8L418.5 254.2L419.7 253.1L420.8 251.8L421.7 250.1L422.5 248.2L423.1 246.1L423.5 244.0L423.7 241.9L423.7 239.8L423.6 237.9L423.3 236.2L422.8 234.9L422.3 233.8L421.7 233.2L421.0 233.0L420.3 233.2L419.7 233.8L419.2 234.9L418.7 236.2L418.4 237.9L418.3 239.8L418.3 241.9L418.5 244.0L418.9 246.1L419.5 248.2L420.3 250.1L421.2 251.8L422.3 253.1L423.5 254.2L424.7 254.8L426.0 255.0" class="fib"/>
+<path class="fib" d="M602 138C602 62 680 80 768 80"/>
+<g transform="translate(345 118) rotate(90)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<g transform="translate(480 188) rotate(-90)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<g transform="translate(368 255) rotate(0)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<g transform="translate(434 255) rotate(180)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<g transform="translate(602 146) rotate(-90)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<g transform="translate(776 80) rotate(180)">
+<rect x="-6" y="-9" width="5" height="18" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="-1" y="-6" width="4" height="12" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="3" y="-3" width="5" height="6" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+</g>
+<text class="t" x="367" y="174" text-anchor="middle">Fiber</text>
+<text class="t" x="690" y="64" text-anchor="middle">Fiber</text>
+<text class="t" x="401" y="280" text-anchor="middle">Fiber</text>
+</g>
+<g id="excitation-optics">
+<rect x="56" y="130" width="72" height="40" fill="#38343c" stroke="#222" stroke-width="0.8" />
+<rect x="56" y="141" width="72" height="18" fill="url(#las)" stroke="none" stroke-width="0" />
+<text class="t" x="92" y="122" text-anchor="middle">CW laser</text>
+<rect x="56" y="310" width="72" height="40" fill="#38343c" stroke="#222" stroke-width="0.8" />
+<rect x="56" y="321" width="72" height="18" fill="url(#las)" stroke="none" stroke-width="0" />
+<text class="t" x="92" y="302" text-anchor="middle">Pulsed laser</text>
+<rect x="170.0" y="136.0" width="4" height="28" fill="#222" stroke="#222" stroke-width="0.8" />
+<text class="t" x="172" y="128" text-anchor="middle">OD</text>
+<g transform="translate(215 150) rotate(-45) scale(1 1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<g transform="translate(215 85) rotate(-45) scale(1 -1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<g transform="translate(345 85) rotate(45) scale(1 -1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<rect x="169.5" y="316.0" width="5" height="28" fill="url(#wp)" stroke="#222" stroke-width="0.8" />
+<text class="t" x="172" y="306" text-anchor="middle">λ/2</text>
+<rect x="194" y="318" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="194" y1="318" x2="218" y2="342" stroke="#222" stroke-width=".9"/>
+<rect x="194" y="362" width="24" height="3" fill="#222" stroke="none" stroke-width="0" />
+<rect x="194" y="367" width="24" height="3" fill="#222" stroke="none" stroke-width="0" />
+<rect x="194" y="372" width="24" height="3" fill="#222" stroke="none" stroke-width="0" />
+<text class="t" x="226" y="374" text-anchor="start">Beam dump</text>
+<rect x="238" y="319" width="6" height="22" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="276" y="319" width="6" height="22" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<rect x="244" y="321" width="32" height="18" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<path d="M249.0 321v18M254.5 321v18M260.0 321v18M265.5 321v18M271.0 321v18" stroke="#667" stroke-width=".7"/>
+<text class="t" x="260" y="308" text-anchor="middle">AOM</text>
+<rect x="309.5" y="316.0" width="5" height="28" fill="url(#wp)" stroke="#222" stroke-width="0.8" />
+<text class="t" x="312" y="306" text-anchor="middle">λ/2</text>
+<g transform="translate(345 330) rotate(-45) scale(1 1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<g transform="translate(345 255) rotate(-45) scale(1 -1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+</g>
+<g id="microscope">
+<rect x="468" y="243" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="468" y1="243" x2="492" y2="267" stroke="#222" stroke-width=".9"/>
+<path d="M467 312a13 13 0 0 1 26 0z" fill="url(#pd)" stroke="#222" stroke-width=".8"/>
+<text class="t" x="480" y="328" text-anchor="middle">Power monitor</text>
+<rect x="537.5" y="241.0" width="5" height="28" fill="#7fc06a" stroke="#222" stroke-width="0.8" />
+<text class="t" x="540" y="232" text-anchor="middle">LP</text>
+<rect x="588" y="243" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="588" y1="243" x2="612" y2="267" stroke="#222" stroke-width=".9"/>
+<rect x="588" y="173" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="588" y1="197" x2="612" y2="173" stroke="#222" stroke-width=".9"/>
+<rect x="664" y="173" width="18" height="24" fill="#333" stroke="#222" stroke-width="0.8" />
+<rect x="656" y="177" width="8" height="16" fill="url(#steel)" stroke="#222" stroke-width="0.8" />
+<text class="t" x="668" y="214" text-anchor="middle">Camera</text>
+<rect x="586.0" y="297.5" width="28" height="5" fill="url(#wp)" stroke="#222" stroke-width="0.8" />
+<text class="t" x="620" y="305" text-anchor="start">λ/4</text>
+</g>
+<g id="cryostat">
+<rect x="586.0" y="382.5" width="28" height="3" fill="#222" stroke="#222" stroke-width="0.8" />
+<text class="t" x="620" y="389" text-anchor="start">Window</text>
+<path d="M585 416Q600 409 615 416Q600 423 585 416z" fill="url(#glass)" stroke="#222" stroke-width=".8"/>
+<text class="t" x="622" y="421" text-anchor="start">Objective</text>
+<rect x="580" y="440" width="40" height="8" fill="#1b2a8f" stroke="#222" stroke-width="0.8" />
+<text class="t" x="572" y="449" text-anchor="end">Sample</text>
+<rect x="580" y="449" width="40" height="23" fill="#b9b9b9" stroke="#555" stroke-width="0.8" />
+<text class="t" x="600" y="466" text-anchor="middle">X</text>
+<rect x="580" y="473" width="40" height="23" fill="#b9b9b9" stroke="#555" stroke-width="0.8" />
+<text class="t" x="600" y="490" text-anchor="middle">Y</text>
+<rect x="580" y="497" width="40" height="23" fill="#b9b9b9" stroke="#555" stroke-width="0.8" />
+<text class="t" x="600" y="514" text-anchor="middle">Z</text>
+<text class="t" x="572" y="490" text-anchor="end">Positioner</text>
+</g>
+<g id="detection">
+<g transform="translate(0 0)">
+<rect x="808" y="68" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="808" y1="68" x2="832" y2="92" stroke="#222" stroke-width=".9"/>
+<rect x="764" y="130" width="112" height="46" fill="#f4f4f4" stroke="#444" stroke-width="1" rx="3"/>
+<rect x="771" y="137" width="40.32" height="26" fill="#bfc4cc" stroke="#666" stroke-width="0.7" />
+<rect x="825.6" y="138" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="825.6" y="146" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="825.6" y="154" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="834.6" y="138" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="834.6" y="146" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="834.6" y="154" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="843.6" y="138" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="843.6" y="146" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="843.6" y="154" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="852.6" y="138" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="852.6" y="146" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="852.6" y="154" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<circle cx="867" cy="167" r="3.5" fill="#aab0ba" stroke="#666" stroke-width=".6"/>
+<text class="t" x="820" y="194" text-anchor="middle">Spectrometer</text>
+<g transform="translate(930 80) rotate(45) scale(1 -1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<g transform="translate(930 220) rotate(-45) scale(1 1)">
+<path d="M-16 0l4 -3.2V0l4 -3.2V0l4 -3.2V0l4 -3.2V0l4 -3.2V0l4 -3.2V0l4 -3.2V0l4 -3.2V0V6H-16z" fill="url(#metal)" stroke="#222" stroke-width=".8"/>
+</g>
+<text class="t" x="950" y="254" text-anchor="end">Grating</text>
+<rect x="852" y="208" width="24" height="24" fill="url(#glass)" stroke="#222" stroke-width="0.8" />
+<line x1="852" y1="232" x2="876" y2="208" stroke="#222" stroke-width=".9"/>
+<g transform="translate(806 220) rotate(-45) scale(1 -1)">
+<rect x="-16" y="0" width="32" height="5" fill="url(#metal)" stroke="#222" stroke-width="0.8" />
+<path d="M-15.0 9l3-4M-10.7 9l3-4M-6.4 9l3-4M-2.1 9l3-4M2.2 9l3-4M6.5 9l3-4M10.8 9l3-4M15.1 9l3-4" stroke="#222" stroke-width=".7" fill="none"/>
+</g>
+<rect x="794" y="262" width="82" height="78" fill="#5c5c5c" stroke="#222" stroke-width="0.8" />
+<rect x="802" y="270" width="66" height="62" fill="#a5a5a5" stroke="#444" stroke-width="0.8" />
+<text class="t" x="835" y="306" text-anchor="middle">SNSPD</text>
+<rect x="782" y="374" width="106" height="48" fill="#f4f4f4" stroke="#444" stroke-width="1" rx="3"/>
+<rect x="789" y="381" width="38.16" height="28" fill="#bfc4cc" stroke="#666" stroke-width="0.7" />
+<rect x="840.3" y="382" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="840.3" y="390" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="840.3" y="398" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="849.3" y="382" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="849.3" y="390" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="849.3" y="398" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="858.3" y="382" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="858.3" y="390" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="858.3" y="398" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="867.3" y="382" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="867.3" y="390" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<rect x="867.3" y="398" width="6" height="5" fill="#aab0ba" stroke="none" stroke-width="0" />
+<circle cx="879" cy="413" r="3.5" fill="#aab0ba" stroke="#666" stroke-width=".6"/>
+<text class="t" x="835" y="440" text-anchor="middle">Time tagger</text>
+</g>
+</g>
+<g id="computer">
+<g transform="translate(0 0)">
+<rect x="694" y="544" width="60" height="42" fill="#c9cec9" stroke="#444" stroke-width="1" />
+<rect x="700" y="549" width="48" height="31" fill="#fff" stroke="#444" stroke-width="0.8" />
+<path d="M690 590h68l6 10H684z" fill="#dfe3df" stroke="#444"/>
+<text class="t" x="772" y="574" text-anchor="start">PC</text>
+</g>
+</g>
+<text class="t" x="280" y="76" text-anchor="middle" style="fill:#1d4fd7">Laser light</text><text class="t" x="875" y="70" text-anchor="middle" style="fill:#c41414">Emission</text>
+</svg>
