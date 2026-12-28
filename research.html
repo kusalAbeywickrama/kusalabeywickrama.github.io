@@ -12,7 +12,7 @@
 <header>
 <div class="social small"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></div>
 <h1><span>Research</span></h1>
-<div class="kinds pick"><a href="#gaas">GaAs quantum dots</a><a href="#thulium">Thulium</a><a href="#inas">InAs quantum dots</a><a href="#erbium">Erbium</a><a href="#simulation">Simulation</a></div>
+<div class="kinds pick"><a href="#gaas">GaAs quantum dots</a><a href="#inas">InAs quantum dots</a><a href="#ceo2">CeO₂ host</a><a href="#erbium">Er³⁺ in CeO₂</a><a href="#thulium">Tm³⁺ in CeO₂</a><a href="#simulation">Simulation</a></div>
 </header>
 <main>
 <section class="ask" data-topic="gaas">
@@ -32,25 +32,6 @@
     <div><dt>Spectral diffusion</dt><dd>How much do charge fluctuations near a dot broaden its emission?</dd></div>
   </dl>
 </section>
-<section class="ask" data-topic="thulium">
-  <h2>How does Tm³⁺ in CeO₂ convert 1210 nm light to 800 nm?</h2>
-  <p class="about">In epitaxial CeO₂ films on Si and YSZ, Tm³⁺ emits near 793 and 808 nm from the <sup>3</sup>H<sub>4</sub> → <sup>3</sup>H<sub>6</sub> transition, split by the crystal field. Excitation near 1210 nm, on the <sup>3</sup>H<sub>6</sub> → <sup>3</sup>H<sub>5</sub> transition, gives up-converted emission near 800 nm (<a href="https://meetings-archive.aps.org/smt/2026/mar-t00-05/29/">APS Global Physics Summit, 2026</a>). The <sup>3</sup>H<sub>5</sub> level has a lifetime of about 69 µs, long enough for a second excitation step. The emission near 800 nm decays bi-exponentially, with 3.81 and 14.77 µs, attributed to the 793 and 808 nm lines (<a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>).</p>
-  <div class="figs">
-    <div class="slides" tabindex="0" role="group" aria-label="Figures">
-      <figure><img src="tm-a.jpg" alt="Emission spectra at 4 K and 300 K between 700 and 900 nm, with an energy level diagram" width="1500" height="906"><figcaption><p>PL of a 1% Tm³⁺:CeO₂ film on Si at 4 K and 300 K under 355 nm excitation, with the Tm³⁺ energy levels. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
-      <figure><img src="tm-b.jpg" alt="Emission spectra of films on YSZ and Si between 700 and 900 nm" width="1500" height="954"><figcaption><p>PL of 1% Tm³⁺:CeO₂ films on YSZ (001) and Si (001) under 355 nm excitation. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
-      <figure><img src="tm-c.jpg" alt="Color map of infrared emission against excitation wavelength from 790 to 810 nm" width="1500" height="870"><figcaption><p>PL excitation map of the <sup>3</sup>H<sub>6</sub> → <sup>3</sup>H<sub>4</sub> region at 4 K. The color scale is saturated, and the signal above 1350 nm is multiplied by 3. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
-      <figure><img src="tm-d.jpg" alt="Color map of emission near 800 nm against infrared excitation wavelength from 1140 to 1220 nm" width="1500" height="876"><figcaption><p>Up-converted emission near 800 nm as the infrared laser is tuned, with a strong response near 1210 nm. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
-    </div>
-    <div class="show-nav" hidden><button type="button" class="play" aria-label="Pause the figures"></button><button type="button" aria-label="Previous figure">←</button><span></span><button type="button" aria-label="Next figure">→</button></div>
-  </div>
-  <h3>Questions we are pursuing</h3>
-  <dl class="asks">
-    <div><dt>Mechanism</dt><dd>Is the second step excited-state absorption in one ion, or energy transfer between neighboring ions?</dd></div>
-    <div><dt>Excitation</dt><dd>Why is up-conversion also strong for excitation near 1150 nm?</dd></div>
-    <div><dt>Non-radiative loss</dt><dd>How much of the Tm³⁺ excitation is lost through overlap of the 4f and O 2p states?</dd></div>
-  </dl>
-</section>
 <section class="ask" data-topic="inas">
   <h2>Can a gated InAs quantum dot be a single-photon source in the telecom O-band?</h2>
   <p class="about">InAs quantum dots grown by local droplet etching can emit in the telecom O-band. In gated samples, a doped GaAs layer acts as an electron reservoir. The gate voltage charges a dot one electron at a time, from the neutral exciton X to the trion X⁻, and shifts the lines through the Stark effect. We study them with polarization-resolved PL, lifetime and photon correlation measurements at 4 K. These studies are still underway.</p>
@@ -66,6 +47,22 @@
     <div><dt>Charge control</dt><dd>How stable are the X and X⁻ charge states as a function of gate voltage?</dd></div>
     <div><dt>Polarization</dt><dd>What is the fine-structure splitting of the neutral exciton in polarization-resolved PL?</dd></div>
     <div><dt>Purity</dt><dd>What limits g²(0): background light, detector timing or re-excitation?</dd></div>
+  </dl>
+</section>
+<section class="ask" data-topic="ceo2">
+  <h2>Why put rare-earth ions in CeO₂?</h2>
+  <p class="about">In most crystals, the magnetic moments of the lattice nuclei limit how long a quantum state survives. CeO₂ is almost free of them. All stable cerium isotopes have zero nuclear spin, and the only oxygen isotope with a nuclear spin, ¹⁷O, makes up about 0.04% of natural oxygen. Er³⁺ and Tm³⁺ replace Ce in the lattice. The films are grown by pulsed laser deposition on YSZ and Si. X-ray diffraction and ion channeling show that they are single-crystalline (<a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>). Growth on Si also keeps open a path to integration with silicon devices.</p>
+  <div class="figs">
+    <div class="slides" tabindex="0" role="group" aria-label="Figures">
+      <figure><img src="ceo2-cell.svg" alt="Unit cell of cerium oxide with one cerium ion replaced by a rare-earth ion" width="616" height="582"><figcaption><p>Fluorite unit cell of CeO₂, with one Ce⁴⁺ (cyan) replaced by Er³⁺ or Tm³⁺ (blue). O²⁻ is red.</p></figcaption></figure>
+      <figure><img src="ceo2-life.svg" alt="Lifetimes on a logarithmic scale: thulium 3.8, 15 and 69 microseconds, erbium 2.9 and 5.3 milliseconds" width="552" height="330"><figcaption><p>PL lifetimes of the two ions in the same host, labeled by emission wavelength. Values from <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
+    </div>
+    <div class="show-nav" hidden><button type="button" class="play" aria-label="Pause the figures"></button><button type="button" aria-label="Previous figure">←</button><span></span><button type="button" aria-label="Next figure">→</button></div>
+  </div>
+  <h3>Two ions, one host</h3>
+  <dl class="asks">
+    <div><dt><a href="#erbium">Er³⁺ in CeO₂</a></dt><dd>Emits in the telecom C-band with lifetimes of 2.9 to 5.3 ms. In DFT, the Er 4f states stay isolated from the O 2p states.</dd></div>
+    <div><dt><a href="#thulium">Tm³⁺ in CeO₂</a></dt><dd>Converts 1210 nm light to 800 nm. The lifetimes are in the microsecond range, and DFT suggests that overlap of the Tm 4f and O 2p states opens non-radiative channels.</dd></div>
   </dl>
 </section>
 <section class="ask" data-topic="erbium">
@@ -84,6 +81,25 @@
     <div><dt>Quenching</dt><dd>How do oxygen vacancies and Er concentration limit the lifetime?</dd></div>
     <div><dt>Coherence</dt><dd>Does the low nuclear spin density lead to long optical and spin coherence times, T₂?</dd></div>
     <div><dt>Cavities</dt><dd>How much Purcell enhancement does it take to detect a single Er³⁺ ion?</dd></div>
+  </dl>
+</section>
+<section class="ask" data-topic="thulium">
+  <h2>How does Tm³⁺ in CeO₂ convert 1210 nm light to 800 nm?</h2>
+  <p class="about">In epitaxial CeO₂ films on Si and YSZ, Tm³⁺ emits near 793 and 808 nm from the <sup>3</sup>H<sub>4</sub> → <sup>3</sup>H<sub>6</sub> transition, split by the crystal field. Excitation near 1210 nm, on the <sup>3</sup>H<sub>6</sub> → <sup>3</sup>H<sub>5</sub> transition, gives up-converted emission near 800 nm (<a href="https://meetings-archive.aps.org/smt/2026/mar-t00-05/29/">APS Global Physics Summit, 2026</a>). The <sup>3</sup>H<sub>5</sub> level has a lifetime of about 69 µs, long enough for a second excitation step. The emission near 800 nm decays bi-exponentially, with 3.81 and 14.77 µs, attributed to the 793 and 808 nm lines (<a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>).</p>
+  <div class="figs">
+    <div class="slides" tabindex="0" role="group" aria-label="Figures">
+      <figure><img src="tm-a.jpg" alt="Emission spectra at 4 K and 300 K between 700 and 900 nm, with an energy level diagram" width="1500" height="906"><figcaption><p>PL of a 1% Tm³⁺:CeO₂ film on Si at 4 K and 300 K under 355 nm excitation, with the Tm³⁺ energy levels. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
+      <figure><img src="tm-b.jpg" alt="Emission spectra of films on YSZ and Si between 700 and 900 nm" width="1500" height="954"><figcaption><p>PL of 1% Tm³⁺:CeO₂ films on YSZ (001) and Si (001) under 355 nm excitation. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
+      <figure><img src="tm-c.jpg" alt="Color map of infrared emission against excitation wavelength from 790 to 810 nm" width="1500" height="870"><figcaption><p>PL excitation map of the <sup>3</sup>H<sub>6</sub> → <sup>3</sup>H<sub>4</sub> region at 4 K. The color scale is saturated, and the signal above 1350 nm is multiplied by 3. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
+      <figure><img src="tm-d.jpg" alt="Color map of emission near 800 nm against infrared excitation wavelength from 1140 to 1220 nm" width="1500" height="876"><figcaption><p>Up-converted emission near 800 nm as the infrared laser is tuned, with a strong response near 1210 nm. From <a href="https://doi.org/10.1002/adfm.202532166">Advanced Functional Materials, 2026</a>.</p></figcaption></figure>
+    </div>
+    <div class="show-nav" hidden><button type="button" class="play" aria-label="Pause the figures"></button><button type="button" aria-label="Previous figure">←</button><span></span><button type="button" aria-label="Next figure">→</button></div>
+  </div>
+  <h3>Questions we are pursuing</h3>
+  <dl class="asks">
+    <div><dt>Mechanism</dt><dd>Is the second step excited-state absorption in one ion, or energy transfer between neighboring ions?</dd></div>
+    <div><dt>Excitation</dt><dd>Why is up-conversion also strong for excitation near 1150 nm?</dd></div>
+    <div><dt>Non-radiative loss</dt><dd>How much of the Tm³⁺ excitation is lost through overlap of the 4f and O 2p states?</dd></div>
   </dl>
 </section>
 <section class="ask" data-topic="simulation">
@@ -123,7 +139,7 @@ document.querySelectorAll('.figs').forEach(figs => {
 });
 </script>
 <script>
-// Show one topic at a time: research.html#gaas, #thulium, #inas, #erbium or #simulation. The first button is the default.
+// Show one topic at a time: research.html#gaas, #inas, #ceo2, #erbium, #thulium or #simulation. The first button is the default.
 (() => {
   const topics = [...document.querySelectorAll('[data-topic]')], links = [...document.querySelectorAll('.pick a')];
   const show = k => {
