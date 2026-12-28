@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research, Kusal Abeywickrama</title>
 <meta name="description" content="Research on erbium and thulium in cerium oxide, and on InAs and GaAs quantum dots.">
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 </head>
 <body class="inner">
 <nav aria-label="Main"><a class="name" href="index.html">Kusal Abeywickrama</a><a class="tab" href="index.html">Home</a><a class="tab" href="research.html" aria-current="page">Research</a><a class="tab" href="lab.html">Lab</a><a class="tab" href="resume.html">Résumé</a><a class="tab" href="publications.html">Publications</a><span class="social"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></span></nav>
 <header>
 <div class="social small"><a href="mailto:kusalabeywickrama@ou.edu" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="icons.svg#email"/></svg></a><a href="https://scholar.google.com/citations?hl=en&amp;user=uELdkbwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true"><use href="icons.svg#scholar"/></svg></a><a href="https://orcid.org/0009-0007-9020-745X" aria-label="ORCID" title="ORCID"><svg aria-hidden="true"><use href="icons.svg#orcid"/></svg></a><a href="https://www.linkedin.com/in/kusalabeywickarama" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="icons.svg#linkedin"/></svg></a></div>
 <h1><span>Research</span></h1>
-<div class="kinds pick"><a href="#all" aria-current="true">All</a><a style="--c:var(--qd)" data-kind="gaas" href="#gaas">GaAs quantum dots</a><a style="--c:var(--tm)" data-kind="tm" href="#thulium">Thulium</a><a style="--c:var(--inas)" data-kind="inas" href="#inas">InAs quantum dots</a><a style="--c:var(--er)" data-kind="er" href="#erbium">Erbium</a></div>
+<div class="kinds pick"><a style="--c:var(--qd)" data-kind="gaas" href="#gaas">GaAs quantum dots</a><a style="--c:var(--tm)" data-kind="tm" href="#thulium">Thulium</a><a style="--c:var(--inas)" data-kind="inas" href="#inas">InAs quantum dots</a><a style="--c:var(--er)" data-kind="er" href="#erbium">Erbium</a><a href="#simulation">Simulation</a></div>
 </header>
 <main>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="ir" gradientUnits="userSpaceOnUse" x1="0" x2="1000" y1="0" y2="0"><stop offset="0.000" stop-color="#a069ff"/><stop offset="0.070" stop-color="#8f86ff"/><stop offset="0.302" stop-color="#3fb4ff"/><stop offset="0.535" stop-color="#3fe08a"/><stop offset="0.651" stop-color="#f0e23c"/><stop offset="0.767" stop-color="#ffb030"/><stop offset="0.837" stop-color="#ff8a3a"/><stop offset="0.924" stop-color="#ff4b3e"/><stop offset="1.000" stop-color="#e8304a"/></linearGradient></svg>
@@ -58,7 +58,7 @@
 <section>
   <h2>Simulation</h2>
   <div class="col">
-    <div class="topic plain">
+    <div class="topic" data-topic="simulation">
       <h3>Simulating photonic circuits</h3>
       <div class="goal"><h4>Goal</h4><p>Work out how good a real photon source has to be for a linear optical quantum gate to perform well.</p></div>
       <p>I simulate linear optical quantum computing circuits, to see how the imperfections of a real photon source carry through to a gate.</p>
@@ -66,13 +66,13 @@
   </div>
 </section>
 <script>
-// Show one emitter at a time: research.html#gaas, #thulium, #inas, #erbium, or everything
+// Show one topic at a time: research.html#gaas, #thulium, #inas, #erbium or #simulation. The first button is the default.
 (() => {
   const topics = [...document.querySelectorAll('[data-topic]')], links = [...document.querySelectorAll('.pick a')];
   const show = k => {
-    if (!topics.some(t => t.dataset.topic === k)) k = 'all';
-    topics.forEach(t => { t.hidden = k !== 'all' && t.dataset.topic !== k; });
-    document.querySelectorAll('main section').forEach(s => { s.hidden = k !== 'all' && !s.querySelector('[data-topic]:not([hidden])'); });
+    if (!topics.some(t => t.dataset.topic === k)) k = links[0].getAttribute('href').slice(1);
+    topics.forEach(t => { t.hidden = t.dataset.topic !== k; });
+    document.querySelectorAll('main section').forEach(s => { s.hidden = !s.querySelector('[data-topic]:not([hidden])'); });
     links.forEach(a => a.getAttribute('href') === '#' + k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   };
   const fromUrl = () => show(location.hash.slice(1));
